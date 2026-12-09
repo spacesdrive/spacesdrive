@@ -4,7 +4,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-card-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/profile-card-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.svg">
-  <img src="./assets/profile-card-light.svg" alt="Ujjwal Kumar Rai (@spacesdrive): ASCII portrait with system-info style profile. GitHub stats: 15 public repos, 268 stars, 33 forks, 1,425 commits, 78 pull requests, 165 issues, 4 followers, 1,780 contributions in the past year, 543,734 net lines of code." width="100%">
+  <img src="./assets/profile-card-light.svg" alt="Ujjwal Kumar Rai (@spacesdrive): ASCII portrait with system-info style profile. GitHub stats: 15 public repos, 270 stars, 33 forks, 1,430 commits, 78 pull requests, 165 issues, 4 followers, 1,785 contributions in the past year, 543,735 net lines of code." width="100%">
 </picture>
 <!-- GITHUB_STATS_END -->
 
